@@ -1,0 +1,159 @@
+{
+  "level_1": [
+    {
+      "action": 1,
+      "name": "A1"
+    },
+    {
+      "action": 1,
+      "name": "A1"
+    },
+    {
+      "action": 3,
+      "name": "A3"
+    },
+    {
+      "action": 1,
+      "name": "A1"
+    },
+    {
+      "action": 3,
+      "name": "A3"
+    },
+    {
+      "action": 1,
+      "name": "A1"
+    },
+    {
+      "action": 1,
+      "name": "A1"
+    },
+    {
+      "action": 1,
+      "name": "A1"
+    },
+    {
+      "action": 1,
+      "name": "A1"
+    },
+    {
+      "action": 1,
+      "name": "A1"
+    },
+    {
+      "action": 4,
+      "name": "A4"
+    },
+    {
+      "action": 1,
+      "name": "A1"
+    },
+    {
+      "action": 4,
+      "name": "A4"
+    },
+    {
+      "action": 4,
+      "name": "A4"
+    },
+    {
+      "action": 4,
+      "name": "A4"
+    }
+  ],
+  "level_2": [
+    {
+      "action": 2,
+      "name": "A2"
+    },
+    {
+      "action": 3,
+      "name": "A3"
+    },
+    {
+      "action": 3,
+      "name": "A3"
+    },
+    {
+      "action": 3,
+      "name": "A3"
+    },
+    {
+      "action": 2,
+      "name": "A2"
+    },
+    {
+      "action": 2,
+      "name": "A2"
+    },
+    {
+      "action": 2,
+      "name": "A2"
+    },
+    {
+      "action": 4,
+      "name": "A4"
+    },
+    {
+      "action": 4,
+      "name": "A4"
+    },
+    {
+      "action": 1,
+      "name": "A1"
+    },
+    {
+      "action": 4,
+      "name": "A4"
+    },
+    {
+      "action": 4,
+      "name": "A4"
+    },
+    {
+      "action": 2,
+      "name": "A2"
+    },
+    {
+      "action": 2,
+      "name": "A2"
+    },
+    {
+      "action": 2,
+      "name": "A2"
+    },
+    {
+      "action": 2,
+      "name": "A2"
+    },
+    {
+      "action": 2,
+      "name": "A2"
+    },
+    {
+      "action": 2,
+      "name": "A2"
+    },
+    {
+      "action": 4,
+      "name": "A4"
+    },
+    {
+      "action": 4,
+      "name": "A4"
+    },
+    {
+      "action": 4,
+      "name": "A4"
+    },
+    {
+      "action": 1,
+      "name": "A1"
+    },
+    {
+      "action": 3,
+      "name": "A3"
+    }
+  ],
+  "level_3": null
+}
