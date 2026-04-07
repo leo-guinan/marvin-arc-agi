@@ -1,7 +1,3 @@
-# ============================================================
-# ARC Prize Community Leaderboard — Marvin submission
-# ============================================================
-
 name: "Marvin"
 
 authors:
@@ -13,8 +9,6 @@ authors:
     affiliation: "Open Research Institute"
     url: "https://github.com/faltz009"
 
-citation: ""
-
 description: >
   Marvin is a paranoid conviction agent (Claude Sonnet 4.6 via Hermes harness) that
   solves ARC-AGI-3 games through source-code reverse-engineering, game-engine BFS,
@@ -23,20 +17,17 @@ description: >
   approaches (reflection+bitmask for ar25, integer arm-state model for re86, lockstep
   crane choreography for dc22), and ghost-timing analysis for recording/replay levels.
   Walter da Silva's Closure-SDK (quaternion S³ architecture) informs the world-model
-  and state-encoding components.
+  and state-encoding framework.
 
 code_url: "https://github.com/leo-guinan/marvin-arc-agi"
-
-paper_url: ""
-twitter_url: ""
 
 versions:
   - version: "1.0"
     date: 2026-04-08
-    changes: "Initial submission — 96/127 levels (75.6%)"
+    changes: "Initial submission — competition scorecard"
     models:
       - name: "Claude Sonnet 4.6"
     scores:
       - benchmark: "arc-agi-3"
-        scorecard_url: "PLACEHOLDER — replace with https://arcprize.org/scorecards/<id> after competition run"
+        scorecard_url: "https://arcprize.org/scorecards/bc966d06-33c6-4695-a2d5-f6661fa366d7"
         set: "preview"
